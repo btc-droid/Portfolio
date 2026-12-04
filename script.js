@@ -50,12 +50,12 @@ function updateActiveNavLink() {
 // ===== TYPING ANIMATION =====
 const typingEl = document.getElementById('typingText');
 const words = [
-  'web applications',
-  'mobile apps',
-  'ML solutions',
-  'REST APIs',
-  'PWA experiences',
-  'beautiful UIs',
+  'chatbot AI untuk bisnis',
+  'model machine learning',
+  'detektor pesan penipuan',
+  'aplikasi web modern',
+  'API & otomasi cerdas',
+  'dashboard data real-time',
 ];
 
 let wordIndex = 0;
