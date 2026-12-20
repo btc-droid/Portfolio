@@ -253,7 +253,7 @@ filterBtns.forEach(btn => {
     projectCards.forEach(card => {
       const category = card.dataset.category;
 
-      if (filter === 'all' || category === filter) {
+      if (filter === 'all' || (category && category.split(' ').includes(filter))) {
         card.classList.remove('hidden');
         card.style.animation = 'fadeInCard 0.4s ease forwards';
       } else {
